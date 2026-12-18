@@ -44,7 +44,7 @@ EduManage/
 
 1. Clone Repository
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/goswamiayush1003-web/EduManage-Student-Management-System.git
 
 2. Open Project Folder
 
